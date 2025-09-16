@@ -1,0 +1,11 @@
+## DNS
+nslookup --type=CNAME shop.website.thm
+nslookup --type=TXT website.thm
+nslookup --type=MX website.thm
+nslookup --type=A website.thm
+
+## HTTP
+https://http.cat/
+
+## Website
+HTML Inejction : <a href='http://hacker.com'>Click here</a>
